@@ -1,3 +1,5 @@
+> not finished
+
 SCM contains few required components for fillfull functionality:
 + Message Broker;
 + Event Log;
